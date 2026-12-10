@@ -1,0 +1,2200 @@
+{
+  "review_date": "2026-12-10",
+  "sections": {
+    "language-understanding": {
+      "title": "Language Understanding & Generation",
+      "description": "Classical NLP tasks, question answering, and language generation."
+    },
+    "knowledge-reasoning": {
+      "title": "Knowledge, Reasoning & Mathematics",
+      "description": "General knowledge, scientific reasoning, mathematics, and abstract reasoning."
+    },
+    "coding": {
+      "title": "Coding & Software Engineering",
+      "description": "Program synthesis, repository work, and executable code tasks."
+    },
+    "agents": {
+      "title": "Agents, Tools & Professional Work",
+      "description": "Tool calling, browsing, computer use, multi-agent and real-world workflows."
+    },
+    "long-context-rag": {
+      "title": "Long Context, Retrieval & RAG",
+      "description": "Long-context comprehension, evidence retrieval, and grounded generation."
+    },
+    "multimodal": {
+      "title": "Multimodal & Document Understanding",
+      "description": "Visual reasoning, document extraction, and multimodal tasks."
+    },
+    "safety-reliability": {
+      "title": "Safety, Factuality & Reliability",
+      "description": "Truthfulness, robustness, security detection, and calibration."
+    },
+    "multilingual": {
+      "title": "Multilingual & Language-Specific Evaluation",
+      "description": "Cross-lingual benchmarks and language-specific evaluations."
+    },
+    "specialized": {
+      "title": "Domain-Specific & Research Evaluation",
+      "description": "Scientific, healthcare, legal, ESG, and other specialized assessments."
+    },
+    "system-performance": {
+      "title": "System Performance",
+      "description": "System-level training, serving, latency and throughput evaluations."
+    },
+    "metrics-methods": {
+      "title": "Metrics & Evaluation Methods",
+      "description": "Scoring methods and task references, not standalone benchmark datasets."
+    }
+  },
+  "entries": [
+    {
+      "name": "CoNLL-2003",
+      "category": "language-understanding",
+      "year": "2003",
+      "venue": "CoNLL 2003 workshop",
+      "focus": "Named entity recognition",
+      "paper": "https://aclanthology.org/W03-0419.pdf",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "CoNLL-2003",
+      "id": "conll-2003"
+    },
+    {
+      "name": "ROUGE",
+      "category": "metrics-methods",
+      "year": "2004",
+      "venue": "ACL workshop 2004",
+      "focus": "Lexical overlap for summarization",
+      "paper": "https://aclanthology.org/W04-1013.pdf",
+      "resources": {
+        "Code": "https://github.com/google-research/google-research/tree/master/rouge"
+      },
+      "kind": "Metric",
+      "note": "Not a dataset or benchmark suite.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "ROUGE",
+      "id": "rouge"
+    },
+    {
+      "name": "IMDb (Large Movie Review Dataset)",
+      "category": "language-understanding",
+      "year": "2011",
+      "venue": "ACL 2011",
+      "focus": "Binary movie-review sentiment classification",
+      "paper": "https://aclanthology.org/P11-1015.pdf",
+      "resources": {
+        "Project": "http://ai.stanford.edu/~amaas/data/sentiment/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "IMDb",
+      "id": "imdb-large-movie-review-dataset"
+    },
+    {
+      "name": "SST / SST-2",
+      "category": "language-understanding",
+      "year": "2013",
+      "venue": "EMNLP 2013",
+      "focus": "Fine-grained and binary sentiment classification",
+      "paper": "https://aclanthology.org/D13-1170.pdf",
+      "resources": {
+        "Project": "https://nlp.stanford.edu/sentiment/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SST",
+      "id": "sst-sst-2"
+    },
+    {
+      "name": "SNLI",
+      "category": "language-understanding",
+      "year": "2015",
+      "venue": "EMNLP 2015",
+      "focus": "Natural language inference",
+      "paper": "https://aclanthology.org/D15-1075.pdf",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SNLI",
+      "id": "snli"
+    },
+    {
+      "name": "Story Cloze",
+      "category": "language-understanding",
+      "year": "2016",
+      "venue": "NAACL 2016",
+      "focus": "Commonsense narrative completion",
+      "paper": "https://aclanthology.org/N16-1098.pdf",
+      "resources": {
+        "Project": "https://cs.rochester.edu/nlp/rocstories/"
+      },
+      "kind": "Benchmark",
+      "note": "Access and evaluation split should be checked; do not label unavailable without evidence.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "Story Cloze",
+      "id": "story-cloze"
+    },
+    {
+      "name": "LAMBADA",
+      "category": "language-understanding",
+      "year": "2016",
+      "venue": "ACL 2016",
+      "focus": "Discourse-dependent final-word prediction",
+      "paper": "https://aclanthology.org/P16-1144.pdf",
+      "resources": {
+        "Data": "https://zenodo.org/record/2630551"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "LAMBADA",
+      "id": "lambada"
+    },
+    {
+      "name": "SQuAD v1.1 / v2.0",
+      "category": "language-understanding",
+      "year": "2016/2018",
+      "venue": "EMNLP 2016 / ACL 2018",
+      "focus": "Extractive QA; v2 includes unanswerable questions",
+      "paper": "https://aclanthology.org/D16-1264/",
+      "resources": {
+        "v2 paper": "https://aclanthology.org/P18-2124/",
+        "Project": "https://rajpurkar.github.io/SQuAD-explorer/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SQuAD",
+      "id": "squad-v1-1-v2-0"
+    },
+    {
+      "name": "TriviaQA",
+      "category": "language-understanding",
+      "year": "2017",
+      "venue": "ACL 2017",
+      "focus": "Evidence-based question answering",
+      "paper": "https://aclanthology.org/P17-1147.pdf",
+      "resources": {
+        "Code": "https://github.com/mandarjoshi90/triviaqa"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "TriviaQA",
+      "id": "triviaqa"
+    },
+    {
+      "name": "CNN/DailyMail",
+      "category": "language-understanding",
+      "year": "2017",
+      "venue": "ACL 2017",
+      "focus": "News article summarization",
+      "paper": "https://aclanthology.org/P17-1099.pdf",
+      "resources": {
+        "Code": "https://github.com/abisee/cnn-dailymail"
+      },
+      "kind": "Benchmark",
+      "note": "2017 refers to the cited summarization paper, not necessarily the first dataset release.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "CNN/DM",
+      "id": "cnn-dailymail"
+    },
+    {
+      "name": "RACE",
+      "category": "language-understanding",
+      "year": "2017",
+      "venue": "EMNLP 2017",
+      "focus": "Exam-style reading comprehension",
+      "paper": "https://aclanthology.org/D17-1082.pdf",
+      "resources": {
+        "Code": "https://github.com/qizhex/RACE_AR_baselines"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "RACE",
+      "id": "race"
+    },
+    {
+      "name": "SRL",
+      "category": "metrics-methods",
+      "year": "2017",
+      "venue": "ACL 2017",
+      "focus": "Semantic role labeling method using CoNLL task data",
+      "paper": "https://aclanthology.org/P17-1044.pdf",
+      "resources": {
+        "Code": "https://github.com/luheng/deep_srl"
+      },
+      "kind": "Task / method",
+      "note": "The cited 2017 paper is a method, not a new benchmark named SRL.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SRL",
+      "id": "srl"
+    },
+    {
+      "name": "SWAG",
+      "category": "knowledge-reasoning",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Grounded commonsense inference",
+      "paper": "https://aclanthology.org/D18-1009/",
+      "resources": {
+        "Project": "https://rowanzellers.com/swag/"
+      },
+      "kind": "Benchmark",
+      "note": "Not a general NLI dataset.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SWAG",
+      "id": "swag"
+    },
+    {
+      "name": "FEVER",
+      "category": "safety-reliability",
+      "year": "2018",
+      "venue": "NAACL 2018",
+      "focus": "Evidence-based claim verification",
+      "paper": "https://aclanthology.org/N18-1074.pdf",
+      "resources": {
+        "Project": "https://fever.ai/dataset/fever.html"
+      },
+      "kind": "Benchmark",
+      "note": "Fact verification, not generic information extraction.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "FEVER",
+      "id": "fever"
+    },
+    {
+      "name": "OpenBookQA",
+      "category": "knowledge-reasoning",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Science QA and commonsense reasoning",
+      "paper": "https://aclanthology.org/D18-1260.pdf",
+      "resources": {
+        "Code": "https://github.com/allenai/OpenBookQA"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "OpenBookQA",
+      "id": "openbookqa"
+    },
+    {
+      "name": "QuAC",
+      "category": "language-understanding",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Information-seeking conversational QA",
+      "paper": "https://aclanthology.org/D18-1241.pdf",
+      "resources": {
+        "Project": "https://quac.ai/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "QuAC",
+      "id": "quac"
+    },
+    {
+      "name": "SciTail",
+      "category": "language-understanding",
+      "year": "2018",
+      "venue": "AAAI 2018",
+      "focus": "Science-domain textual entailment",
+      "paper": "http://ai2-website.s3.amazonaws.com/publications/scitail-aaai-2018_cameraready.pdf",
+      "resources": {
+        "Code": "https://github.com/allenai/scitail"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SciTail",
+      "id": "scitail"
+    },
+    {
+      "name": "XSum",
+      "category": "language-understanding",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Single-sentence abstractive summarization",
+      "paper": "https://aclanthology.org/D18-1206.pdf",
+      "resources": {
+        "Code": "https://github.com/EdinburghNLP/XSum/tree/master/XSum-Dataset"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "XSum",
+      "id": "xsum"
+    },
+    {
+      "name": "DROP",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "NAACL 2019",
+      "focus": "Discrete reasoning over passages",
+      "paper": "https://aclanthology.org/N19-1246.pdf",
+      "resources": {
+        "Code": "https://github.com/allenai/allennlp-models#tasks-and-components"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "DROP",
+      "id": "drop"
+    },
+    {
+      "name": "GLUE",
+      "category": "language-understanding",
+      "year": "2018",
+      "venue": "ICLR 2019",
+      "focus": "Multi-task natural language understanding",
+      "paper": "https://openreview.net/pdf?id=rJ4km2R5t7",
+      "resources": {
+        "Code": "https://github.com/nyu-mll/GLUE-baselines"
+      },
+      "kind": "Benchmark",
+      "note": "First paper 2018; ICLR publication 2019.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "GLUE",
+      "id": "glue"
+    },
+    {
+      "name": "SuperGLUE",
+      "category": "language-understanding",
+      "year": "2019",
+      "venue": "NeurIPS 2019",
+      "focus": "Challenging natural language understanding suite",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {
+        "Code": "https://github.com/nyu-mll/jiant"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "SuperGLUE",
+      "id": "superglue"
+    },
+    {
+      "name": "ARC-AGI-1",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "arXiv",
+      "focus": "Abstract grid transformation and rule induction",
+      "paper": "https://arxiv.org/pdf/1911.01547.pdf",
+      "resources": {
+        "Code": "https://github.com/fchollet/ARC/"
+      },
+      "kind": "Benchmark",
+      "note": "Distinct from AI2 ARC (science QA).",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "ARC",
+      "id": "arc-agi-1"
+    },
+    {
+      "name": "HellaSwag",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "ACL 2019",
+      "focus": "Commonsense sentence completion",
+      "paper": "https://aclanthology.org/P19-1472.pdf",
+      "resources": {
+        "Code": "https://github.com/rowanz/hellaswag"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "HellaSwag",
+      "id": "hellaswag"
+    },
+    {
+      "name": "CoQA",
+      "category": "language-understanding",
+      "year": "2019",
+      "venue": "TACL 2019",
+      "focus": "Conversational reading comprehension",
+      "paper": "https://aclanthology.org/Q19-1016.pdf",
+      "resources": {
+        "Project": "https://stanfordnlp.github.io/coqa/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "CoQA",
+      "id": "coqa"
+    },
+    {
+      "name": "Natural Questions (NQ)",
+      "category": "language-understanding",
+      "year": "2019",
+      "venue": "TACL 2019",
+      "focus": "Open-domain QA from real queries",
+      "paper": "https://aclanthology.org/Q19-1026.pdf",
+      "resources": {
+        "Project": "https://ai.google.com/research/NaturalQuestions/dataset"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "NaturalQS",
+      "id": "natural-questions-nq"
+    },
+    {
+      "name": "ANLI",
+      "category": "language-understanding",
+      "year": "2020",
+      "venue": "ACL 2020",
+      "focus": "Adversarial natural language inference",
+      "paper": "https://aclanthology.org/2020.acl-main.441.pdf",
+      "resources": {
+        "Code": "https://github.com/facebookresearch/anli"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "ANLI",
+      "id": "anli"
+    },
+    {
+      "name": "PIQA",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "AAAI 2020",
+      "focus": "Physical commonsense reasoning",
+      "paper": "https://arxiv.org/pdf/1911.11641.pdf",
+      "resources": {
+        "Project": "https://yonatanbisk.com/piqa/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "PIQA",
+      "id": "piqa"
+    },
+    {
+      "name": "WinoGrande",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "AAAI 2020",
+      "focus": "Commonsense pronoun resolution",
+      "paper": "https://arxiv.org/pdf/1907.10641.pdf",
+      "resources": {
+        "Code": "https://github.com/allenai/winogrande"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "WinoGrande",
+      "id": "winogrande"
+    },
+    {
+      "name": "WikiLingua",
+      "category": "multilingual",
+      "year": "2020",
+      "venue": "Findings of EMNLP 2020",
+      "focus": "Cross-lingual abstractive summarization",
+      "paper": "https://aclanthology.org/2020.findings-emnlp.360.pdf",
+      "resources": {
+        "Code": "https://github.com/esdurmus/Wikilingua"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "WiKiLingua",
+      "id": "wikilingua"
+    },
+    {
+      "name": "HumanEval",
+      "category": "coding",
+      "year": "2021",
+      "venue": "arXiv",
+      "focus": "Executable Python function synthesis",
+      "paper": "https://arxiv.org/pdf/2107.03374.pdf",
+      "resources": {
+        "Code": "https://github.com/openai/human-eval"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "HumanEval",
+      "id": "humaneval"
+    },
+    {
+      "name": "MATH",
+      "category": "knowledge-reasoning",
+      "year": "2021",
+      "venue": "NeurIPS 2021",
+      "focus": "Competition mathematics",
+      "paper": "https://arxiv.org/pdf/2103.03874.pdf",
+      "resources": {
+        "Code": "https://github.com/hendrycks/math/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "MATH",
+      "id": "math"
+    },
+    {
+      "name": "MBPP",
+      "category": "coding",
+      "year": "2021",
+      "venue": "arXiv",
+      "focus": "Basic Python program synthesis",
+      "paper": "https://arxiv.org/pdf/2108.07732.pdf",
+      "resources": {
+        "Code": "https://github.com/google-research/google-research/tree/master/mbpp"
+      },
+      "kind": "Benchmark",
+      "note": "Not reading comprehension.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "MBPP",
+      "id": "mbpp"
+    },
+    {
+      "name": "MMLU",
+      "category": "knowledge-reasoning",
+      "year": "2020",
+      "venue": "ICLR 2021",
+      "focus": "Multidisciplinary knowledge and problem solving",
+      "paper": "https://arxiv.org/abs/2009.03300",
+      "resources": {
+        "Code": "https://github.com/hendrycks/test"
+      },
+      "kind": "Benchmark",
+      "note": "Corrected name; first preprint 2020.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "MULL",
+      "id": "mmlu"
+    },
+    {
+      "name": "GSM8K",
+      "category": "knowledge-reasoning",
+      "year": "2021",
+      "venue": "arXiv",
+      "focus": "Grade-school mathematical word problems",
+      "paper": "https://arxiv.org/pdf/2110.14168.pdf",
+      "resources": {
+        "Code": "https://github.com/openai/grade-school-math"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "GSM8K",
+      "id": "gsm8k"
+    },
+    {
+      "name": "BIG-bench",
+      "category": "knowledge-reasoning",
+      "year": "2022",
+      "venue": "arXiv",
+      "focus": "Broad language-model capabilities across many tasks",
+      "paper": "https://arxiv.org/pdf/2206.04615.pdf",
+      "resources": {
+        "Code": "https://github.com/google/BIG-bench"
+      },
+      "kind": "Benchmark",
+      "note": "Do not conflate task counts across versions.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "BIG-bench",
+      "id": "big-bench"
+    },
+    {
+      "name": "XL-Sum",
+      "category": "multilingual",
+      "year": "2021",
+      "venue": "Findings of ACL-IJCNLP 2021",
+      "focus": "Multilingual abstractive summarization",
+      "paper": "https://aclanthology.org/2021.findings-acl.413.pdf",
+      "resources": {
+        "Code": "https://github.com/csebuetnlp/xl-sum"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "XLSum",
+      "id": "xl-sum"
+    },
+    {
+      "name": "REFUTE",
+      "category": "specialized",
+      "year": "2026",
+      "venue": "Dataset card",
+      "focus": "Scientific critique and epistemic calibration",
+      "paper": "https://huggingface.co/datasets/BGPT-OFFICIAL/refute/blob/main/TECHNICAL_REPORT.md",
+      "resources": {
+        "Dataset": "https://huggingface.co/datasets/BGPT-OFFICIAL/refute"
+      },
+      "kind": "Dataset / report",
+      "note": "Publisher-provided resource; peer-review status not established.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "REFUTE",
+      "id": "refute"
+    },
+    {
+      "name": "SecLens",
+      "category": "safety-reliability",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Stakeholder-specific security vulnerability detection",
+      "paper": "https://arxiv.org/abs/2604.01637",
+      "resources": {
+        "Code": "https://github.com/mattersec-labs/seclens"
+      },
+      "kind": "Benchmark",
+      "note": "arXiv title differs from original README; use the linked paper rather than a reconstructed title.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "SecLens",
+      "id": "seclens"
+    },
+    {
+      "name": "PerspectiveGap",
+      "category": "agents",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Multi-agent prompt orchestration and role-information assignment",
+      "paper": "https://arxiv.org/abs/2606.08878",
+      "resources": {
+        "Code": "https://github.com/WhymustIhaveaname/PerspectiveGap"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "PerspectiveGap",
+      "id": "perspectivegap"
+    },
+    {
+      "name": "DocuBench",
+      "category": "multimodal",
+      "year": "2026",
+      "venue": "Repository",
+      "focus": "Schema-guided structured document extraction",
+      "paper": "",
+      "resources": {
+        "Code": "https://github.com/DocuPipe/DocuBench"
+      },
+      "kind": "Benchmark project",
+      "note": "No paper supplied; version and scoring implementation require review.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "DocuBench",
+      "id": "docubench"
+    },
+    {
+      "name": "StructEval",
+      "category": "coding",
+      "year": "2025",
+      "venue": "arXiv; TMLR claim pending verification",
+      "focus": "Structured text and renderable-format generation",
+      "paper": "https://arxiv.org/abs/2505.20139",
+      "resources": {
+        "Code": "https://github.com/TIGER-AI-Lab/StructEval"
+      },
+      "kind": "Benchmark",
+      "note": "2025 preprint revised in 2026; pin the release before using task counts.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "StructEval",
+      "id": "structeval"
+    },
+    {
+      "name": "ClawBench",
+      "category": "agents",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Everyday online tasks executed by agents",
+      "paper": "https://arxiv.org/abs/2604.08523",
+      "resources": {
+        "Code": "https://github.com/TIGER-AI-Lab/ClawBench"
+      },
+      "kind": "Benchmark",
+      "note": "Paper and repository versions may differ; do not combine task counts.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "ClawBench",
+      "id": "clawbench"
+    },
+    {
+      "name": "YYLO Benchmark",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Repository",
+      "focus": "Repeated agent-run evaluation with retained execution evidence",
+      "paper": "",
+      "resources": {
+        "Code": "https://github.com/yylo-dev/yylo-benchmark"
+      },
+      "kind": "Benchmark project",
+      "note": "Repository-only entry; independent validity not established.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "YYLO Benchmark",
+      "id": "yylo-benchmark"
+    },
+    {
+      "name": "SciΠvot",
+      "category": "specialized",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Research judgment at consequential agent decision points",
+      "paper": "https://arxiv.org/abs/2610.21082",
+      "resources": {
+        "Code": "https://github.com/AutoResearch-Factory/SciPIvot"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "SciΠvot",
+      "id": "scipivot"
+    },
+    {
+      "name": "Word Spies",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Dataset card",
+      "focus": "Cooperative clue generation and guessing",
+      "paper": "https://huggingface.co/datasets/daluan/word-spies-llm-benchmark",
+      "resources": {
+        "Dataset": "https://huggingface.co/datasets/daluan/word-spies-llm-benchmark"
+      },
+      "kind": "Dataset / game evaluation",
+      "note": "Judge-dependent game score; not a general agent capability index.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "Word Spies",
+      "id": "word-spies"
+    },
+    {
+      "name": "WebsiteBench",
+      "category": "coding",
+      "year": "2026",
+      "venue": "Repository",
+      "focus": "Reconstruction of full-stack websites from browser exploration",
+      "paper": "",
+      "resources": {
+        "Code": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+        "Harbor Hub": "https://hub.harborframework.com/datasets/websitebench/WebsiteBench"
+      },
+      "kind": "Benchmark project",
+      "note": "Pin task release and hidden-test environment.",
+      "review": "Reference / not fully audited",
+      "origin": "Original table",
+      "original_name": "WebsiteBench",
+      "id": "websitebench"
+    },
+    {
+      "name": "Cross-Task Dissociation",
+      "category": "multimodal",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Visual perspective-taking and intention attribution",
+      "paper": "https://arxiv.org/abs/2608.00261",
+      "resources": {},
+      "kind": "Evaluation study",
+      "note": "Original README claims EMNLP Findings; formal publication not independently confirmed in this review. Existing psychology tasks are adapted for VLM evaluation.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "Cross-Task Dissociation",
+      "id": "cross-task-dissociation"
+    },
+    {
+      "name": "lab-reading-bench",
+      "category": "multimodal",
+      "year": "2026",
+      "venue": "Dataset card / archive",
+      "focus": "Extraction of values, units, and flags from synthetic laboratory reports",
+      "paper": "",
+      "resources": {
+        "Code (access unconfirmed)": "https://github.com/caraulani/lab-reading-bench",
+        "Companion data": "https://huggingface.co/datasets/lifefrom/lab-report-corpus",
+        "Archive": "https://doi.org/10.5281/zenodo.24543314"
+      },
+      "kind": "Benchmark / dataset",
+      "note": "Dataset card confirms 4,000 synthetic reports and six conventions; repository access failed during review. Not clinical validation.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "lab-reading-bench",
+      "id": "lab-reading-bench"
+    },
+    {
+      "name": "ESGenius",
+      "category": "specialized",
+      "year": "2025",
+      "venue": "EMNLP 2025",
+      "focus": "Source-grounded ESG and sustainability QA",
+      "paper": "https://aclanthology.org/2025.emnlp-main.739/",
+      "resources": {
+        "Code": "https://github.com/ANGEL-NTU/ESGenius",
+        "Data": "https://huggingface.co/datasets/cy0307/ESGenius"
+      },
+      "kind": "Benchmark",
+      "note": "1,136 questions; 231 reference documents. Zero-shot and RAG conditions.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "ESGenius",
+      "id": "esgenius"
+    },
+    {
+      "name": "Procurement Bench",
+      "category": "specialized",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Long procurement tasks across contract management, negotiation and tenders",
+      "paper": "",
+      "resources": {
+        "Project": "https://procurementlab.org/en/procurement-benchmark/",
+        "Results": "https://huggingface.co/datasets/ProcurementLab/procurement-bench-v1",
+        "Repository": "https://github.com/procurementlab/procurement-bench"
+      },
+      "kind": "Results / evaluation",
+      "note": "V1 has 12 tasks; source files, prompts and answer keys are not public. Public result tables are not a runnable task dataset.",
+      "review": "Source checked",
+      "origin": "Original table",
+      "original_name": "Procurement Bench",
+      "id": "procurement-bench"
+    },
+    {
+      "name": "CoLA",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Linguistic acceptability",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "cola"
+    },
+    {
+      "name": "MRPC",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Paraphrase identification",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "mrpc"
+    },
+    {
+      "name": "QQP",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Duplicate question identification",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "qqp"
+    },
+    {
+      "name": "STS-B",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Semantic textual similarity",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "sts-b"
+    },
+    {
+      "name": "CB",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Textual entailment with embedded clauses",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "cb"
+    },
+    {
+      "name": "RTE",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Recognizing textual entailment",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "rte"
+    },
+    {
+      "name": "MNLI",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Multi-genre natural language inference",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "mnli"
+    },
+    {
+      "name": "WNLI",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Winograd-style natural language inference",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "wnli"
+    },
+    {
+      "name": "AX (GLUE)",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Diagnostic natural language inference",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "ax-glue"
+    },
+    {
+      "name": "WiC",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Word-sense disambiguation",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "wic"
+    },
+    {
+      "name": "BoolQ",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Yes/no question answering",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "boolq"
+    },
+    {
+      "name": "QNLI",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Question-answering natural language inference",
+      "paper": "https://arxiv.org/abs/1804.07461",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "qnli"
+    },
+    {
+      "name": "MultiRC",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Multi-sentence reading comprehension",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "multirc"
+    },
+    {
+      "name": "ReCoRD",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Commonsense reading comprehension",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "record"
+    },
+    {
+      "name": "WSC",
+      "category": "language-understanding",
+      "year": "2018/2019",
+      "venue": "GLUE / SuperGLUE reference",
+      "focus": "Winograd schema coreference",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year, not the original task release year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "wsc"
+    },
+    {
+      "name": "COPA",
+      "category": "knowledge-reasoning",
+      "year": "2019",
+      "venue": "SuperGLUE reference",
+      "focus": "Causal commonsense alternatives",
+      "paper": "https://arxiv.org/abs/1905.00537",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Suite reference year.",
+      "review": "Reference / not fully audited",
+      "origin": "Original category",
+      "id": "copa"
+    },
+    {
+      "name": "AI2 ARC (Easy / Challenge)",
+      "category": "knowledge-reasoning",
+      "year": "2018",
+      "venue": "arXiv",
+      "focus": "Grade-school science question answering",
+      "paper": "https://arxiv.org/abs/1803.05457",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/allenai/ai2_arc"
+      },
+      "kind": "Benchmark",
+      "note": "Not ARC-AGI.",
+      "review": "Source checked",
+      "origin": "Original category",
+      "id": "ai2-arc-easy-challenge"
+    },
+    {
+      "name": "MMLU-Pro",
+      "category": "knowledge-reasoning",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Harder multidisciplinary knowledge and reasoning",
+      "paper": "https://arxiv.org/abs/2406.01574",
+      "resources": {
+        "Project / data": "https://github.com/TIGER-AI-Lab/MMLU-Pro"
+      },
+      "kind": "Benchmark",
+      "note": "Do not compare raw accuracy directly to MMLU.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mmlu-pro"
+    },
+    {
+      "name": "GPQA / GPQA Diamond",
+      "category": "knowledge-reasoning",
+      "year": "2023",
+      "venue": "COLM 2024",
+      "focus": "Expert-written science questions",
+      "paper": "https://arxiv.org/abs/2311.12022",
+      "resources": {
+        "Project / data": "https://github.com/idavidrein/gpqa"
+      },
+      "kind": "Benchmark",
+      "note": "Specify full vs Diamond subset.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "gpqa-gpqa-diamond"
+    },
+    {
+      "name": "LiveBench",
+      "category": "knowledge-reasoning",
+      "year": "2024",
+      "venue": "Project / paper",
+      "focus": "Refreshable objective evaluation tasks",
+      "paper": "https://arxiv.org/abs/2406.19314",
+      "resources": {
+        "Project / data": "https://github.com/LiveBench/LiveBench"
+      },
+      "kind": "Benchmark",
+      "note": "Pin release date.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "livebench"
+    },
+    {
+      "name": "Humanity's Last Exam (HLE)",
+      "category": "knowledge-reasoning",
+      "year": "2025",
+      "venue": "Nature 2026",
+      "focus": "Difficult expert academic questions",
+      "paper": "https://arxiv.org/abs/2501.14249",
+      "resources": {
+        "Project / data": "https://lastexam.ai/"
+      },
+      "kind": "Benchmark",
+      "note": "Specify tool access and question subset.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "humanity-s-last-exam-hle"
+    },
+    {
+      "name": "FrontierMath",
+      "category": "knowledge-reasoning",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Advanced expert-authored mathematics",
+      "paper": "https://arxiv.org/abs/2411.04872",
+      "resources": {
+        "Project / data": "https://epoch.ai/frontiermath"
+      },
+      "kind": "Benchmark",
+      "note": "Record tier and access conditions.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "frontiermath"
+    },
+    {
+      "name": "BIG-Bench Hard (BBH)",
+      "category": "knowledge-reasoning",
+      "year": "2022",
+      "venue": "arXiv",
+      "focus": "Challenging subset of BIG-bench tasks",
+      "paper": "https://arxiv.org/abs/2210.09261",
+      "resources": {
+        "Project / data": "https://github.com/suzgunmirac/BIG-Bench-Hard"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "big-bench-hard-bbh"
+    },
+    {
+      "name": "ARC-AGI-2",
+      "category": "knowledge-reasoning",
+      "year": "2025",
+      "venue": "Technical report",
+      "focus": "Abstract reasoning with upgraded grid tasks",
+      "paper": "https://arxiv.org/abs/2505.11831",
+      "resources": {
+        "Project / data": "https://arcprize.org/arc-agi/2"
+      },
+      "kind": "Benchmark",
+      "note": "Record split and inference budget.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "arc-agi-2"
+    },
+    {
+      "name": "ARC-AGI-3",
+      "category": "knowledge-reasoning",
+      "year": "2026",
+      "venue": "Technical report / project",
+      "focus": "Interactive goal discovery and adaptive reasoning",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://arcprize.org/arc-agi/3"
+      },
+      "kind": "Benchmark",
+      "note": "Record harness and efficiency scoring; distinct from static ARC tasks.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "arc-agi-3"
+    },
+    {
+      "name": "EvalPlus",
+      "category": "coding",
+      "year": "2023",
+      "venue": "arXiv",
+      "focus": "Expanded executable tests for HumanEval and MBPP",
+      "paper": "https://arxiv.org/abs/2305.01210",
+      "resources": {
+        "Project / data": "https://github.com/evalplus/evalplus"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "evalplus"
+    },
+    {
+      "name": "LiveCodeBench",
+      "category": "coding",
+      "year": "2024",
+      "venue": "ICLR 2025",
+      "focus": "Time-segmented coding challenges",
+      "paper": "https://arxiv.org/abs/2403.07974",
+      "resources": {
+        "Project / data": "https://github.com/LiveCodeBench/LiveCodeBench"
+      },
+      "kind": "Benchmark",
+      "note": "Pin release, test time limits, and sampling.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "livecodebench"
+    },
+    {
+      "name": "SWE-bench",
+      "category": "coding",
+      "year": "2023",
+      "venue": "ICLR 2024",
+      "focus": "Repository issue resolution",
+      "paper": "https://arxiv.org/abs/2310.06770",
+      "resources": {
+        "Project / data": "https://github.com/SWE-bench/SWE-bench"
+      },
+      "kind": "Benchmark",
+      "note": "Record scaffold, split and runtime.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "swe-bench"
+    },
+    {
+      "name": "SWE-bench Verified",
+      "category": "coding",
+      "year": "2024",
+      "venue": "Project release",
+      "focus": "Human-reviewed SWE-bench issue subset",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://openai.com/index/introducing-swe-bench-verified/"
+      },
+      "kind": "Benchmark",
+      "note": "Known contamination and design concerns; see [audit](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/).",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "swe-bench-verified"
+    },
+    {
+      "name": "SWE-bench Pro",
+      "category": "coding",
+      "year": "2025",
+      "venue": "arXiv",
+      "focus": "Complex software-engineering tasks",
+      "paper": "https://arxiv.org/abs/2509.16941",
+      "resources": {
+        "Project / data": "https://github.com/scaleapi/SWE-bench_Pro-os"
+      },
+      "kind": "Benchmark",
+      "note": "A July 2026 [audit](https://openai.com/index/separating-signal-from-noise-coding-evaluations/) estimates ~30% of the audited tasks had breaking issues; pin the release.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "swe-bench-pro"
+    },
+    {
+      "name": "SWE-sweep",
+      "category": "coding",
+      "year": "2026",
+      "venue": "Project / paper",
+      "focus": "Autonomous bug discovery and repair",
+      "paper": "https://swesweep.com/paper",
+      "resources": {
+        "Project / data": "https://github.com/facebookresearch/swe-sweep"
+      },
+      "kind": "Benchmark",
+      "note": "No issue description supplied to the agent.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "swe-sweep"
+    },
+    {
+      "name": "SWE Atlas",
+      "category": "coding",
+      "year": "2026",
+      "venue": "Project / leaderboard",
+      "focus": "Codebase comprehension, test writing and refactoring",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://labs.scale.com/leaderboard/swe-atlas"
+      },
+      "kind": "Benchmark",
+      "note": "Track subtask and harness.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "swe-atlas"
+    },
+    {
+      "name": "GAIA",
+      "category": "agents",
+      "year": "2023",
+      "venue": "ICLR 2024",
+      "focus": "General assistant tasks with tools and reasoning",
+      "paper": "https://arxiv.org/abs/2311.12983",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/gaia-benchmark/GAIA"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "gaia"
+    },
+    {
+      "name": "WebArena",
+      "category": "agents",
+      "year": "2023",
+      "venue": "ICLR 2024",
+      "focus": "Stateful web interaction",
+      "paper": "https://arxiv.org/abs/2307.13854",
+      "resources": {
+        "Project / data": "https://github.com/web-arena-x/webarena"
+      },
+      "kind": "Benchmark",
+      "note": "Pin environment and grader.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "webarena"
+    },
+    {
+      "name": "AgentBench",
+      "category": "agents",
+      "year": "2023",
+      "venue": "ICLR 2024",
+      "focus": "Agent interaction across environments",
+      "paper": "https://arxiv.org/abs/2308.03688",
+      "resources": {
+        "Project / data": "https://github.com/THUDM/AgentBench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "agentbench"
+    },
+    {
+      "name": "BFCL",
+      "category": "agents",
+      "year": "2024",
+      "venue": "ICML 2025",
+      "focus": "Function calling and multi-turn tool use",
+      "paper": "https://proceedings.mlr.press/v267/patil25a.html",
+      "resources": {
+        "Project / data": "https://github.com/ShishirPatil/gorilla"
+      },
+      "kind": "Benchmark",
+      "note": "Pin BFCL version.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "bfcl"
+    },
+    {
+      "name": "Tau-bench",
+      "category": "agents",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Policy-constrained tool-agent-user interaction",
+      "paper": "https://arxiv.org/abs/2406.12045",
+      "resources": {
+        "Project / data": "https://github.com/sierra-research/tau-bench"
+      },
+      "kind": "Benchmark",
+      "note": "Report pass^k and repeat count.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "tau-bench"
+    },
+    {
+      "name": "Tau2-bench",
+      "category": "agents",
+      "year": "2025",
+      "venue": "arXiv",
+      "focus": "Dual-control conversational agents",
+      "paper": "https://arxiv.org/abs/2506.07982",
+      "resources": {
+        "Project / data": "https://github.com/sierra-research/tau2-bench"
+      },
+      "kind": "Benchmark",
+      "note": "Specify domain and grading revision.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "tau2-bench"
+    },
+    {
+      "name": "BrowseComp",
+      "category": "agents",
+      "year": "2025",
+      "venue": "Project report",
+      "focus": "Difficult open-web information discovery",
+      "paper": "https://openai.com/index/browsecomp/",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Record browser and search tools.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "browsecomp"
+    },
+    {
+      "name": "OSWorld",
+      "category": "agents",
+      "year": "2024",
+      "venue": "NeurIPS 2024",
+      "focus": "Desktop and computer-use task execution",
+      "paper": "https://arxiv.org/abs/2404.07972",
+      "resources": {
+        "Project / data": "https://github.com/xlang-ai/OSWorld"
+      },
+      "kind": "Benchmark",
+      "note": "Pin OS images and task versions.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "osworld"
+    },
+    {
+      "name": "Terminal-Bench",
+      "category": "agents",
+      "year": "2025",
+      "venue": "Project / paper",
+      "focus": "Terminal-based task completion",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://hub.harborframework.com/orgs/terminal-bench/datasets/terminal-bench/latest/readme"
+      },
+      "kind": "Benchmark",
+      "note": "4.0.0 rev. 5 published 2026-11-03; 66 tasks at that snapshot.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "terminal-bench"
+    },
+    {
+      "name": "SkillsBench",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Project / paper",
+      "focus": "Paired agent evaluation with and without skills",
+      "paper": "https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/",
+      "resources": {
+        "Project / data": "https://www.skillsbench.ai/blogs/skillsbench-1-1"
+      },
+      "kind": "Benchmark",
+      "note": "v1.1 has 87 tasks; compare matched harnesses.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "skillsbench"
+    },
+    {
+      "name": "GDPval",
+      "category": "agents",
+      "year": "2025",
+      "venue": "Project report",
+      "focus": "Quality of professional digital deliverables",
+      "paper": "https://openai.com/index/gdpval/",
+      "resources": {
+        "Project / data": "https://evals.openai.com/"
+      },
+      "kind": "Benchmark",
+      "note": "Gold public subset differs from full set.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "gdpval"
+    },
+    {
+      "name": "APEX-Agents",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Cross-application professional workflows",
+      "paper": "https://www.mercor.com/blog/introducing-apex-agents/",
+      "resources": {
+        "Project / data": "https://www.mercor.com/blog/introducing-apex-agents-1-1/"
+      },
+      "kind": "Benchmark",
+      "note": "Version 1.1 updates tasks and grading.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "apex-agents"
+    },
+    {
+      "name": "LifeVal",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Personalized everyday agent tasks",
+      "paper": "https://openai.com/index/lifeval/",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Public report does not imply full public task access.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "lifeval"
+    },
+    {
+      "name": "LongBench",
+      "category": "long-context-rag",
+      "year": "2023",
+      "venue": "ACL 2024",
+      "focus": "Long-context understanding across tasks",
+      "paper": "https://arxiv.org/abs/2308.14508",
+      "resources": {
+        "Project / data": "https://github.com/THUDM/LongBench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "longbench"
+    },
+    {
+      "name": "LongBench v2",
+      "category": "long-context-rag",
+      "year": "2024",
+      "venue": "ACL 2025",
+      "focus": "Long-context reasoning",
+      "paper": "https://aclanthology.org/2025.acl-long.183/",
+      "resources": {
+        "Project / data": "https://github.com/THUDM/LongBench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "longbench-v2"
+    },
+    {
+      "name": "RULER",
+      "category": "long-context-rag",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Synthetic long-context capability and effective context length",
+      "paper": "https://arxiv.org/abs/2404.06654",
+      "resources": {
+        "Project / data": "https://github.com/NVIDIA/RULER"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "ruler"
+    },
+    {
+      "name": "NoLiMa",
+      "category": "long-context-rag",
+      "year": "2025",
+      "venue": "arXiv",
+      "focus": "Long-context retrieval beyond literal matching",
+      "paper": "https://arxiv.org/abs/2502.05167",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "nolima"
+    },
+    {
+      "name": "BEIR",
+      "category": "long-context-rag",
+      "year": "2021",
+      "venue": "NeurIPS 2021",
+      "focus": "Heterogeneous information retrieval",
+      "paper": "https://arxiv.org/abs/2104.08663",
+      "resources": {
+        "Project / data": "https://github.com/beir-cellar/beir"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "beir"
+    },
+    {
+      "name": "KILT",
+      "category": "long-context-rag",
+      "year": "2020",
+      "venue": "NAACL 2021",
+      "focus": "Knowledge-intensive tasks and evidence provenance",
+      "paper": "https://arxiv.org/abs/2009.02252",
+      "resources": {
+        "Project / data": "https://ai.meta.com/tools/kilt"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "kilt"
+    },
+    {
+      "name": "HotpotQA",
+      "category": "long-context-rag",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Multi-hop QA with supporting facts",
+      "paper": "https://aclanthology.org/D18-1259/",
+      "resources": {
+        "Project / data": "https://hotpotqa.github.io/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "hotpotqa"
+    },
+    {
+      "name": "RAGTruth",
+      "category": "long-context-rag",
+      "year": "2024",
+      "venue": "ACL 2024",
+      "focus": "Unsupported and contradictory content in RAG outputs",
+      "paper": "https://arxiv.org/abs/2401.00396",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Preprint timestamp may fall on 2023-12-31; reference year 2024.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "ragtruth"
+    },
+    {
+      "name": "RAGBench",
+      "category": "long-context-rag",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Component-level RAG quality",
+      "paper": "https://arxiv.org/abs/2407.11005",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/rungalileo/ragbench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "ragbench"
+    },
+    {
+      "name": "T2-RAGBench",
+      "category": "long-context-rag",
+      "year": "2025",
+      "venue": "EACL 2026",
+      "focus": "Text-and-table QA over financial reports",
+      "paper": "https://aclanthology.org/2026.eacl-long.8/",
+      "resources": {
+        "Project / data": "https://t2ragbench.demo.hcds.uni-hamburg.de/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "t2-ragbench"
+    },
+    {
+      "name": "MMMU",
+      "category": "multimodal",
+      "year": "2023",
+      "venue": "CVPR 2024",
+      "focus": "Multidisciplinary visual reasoning",
+      "paper": "https://arxiv.org/abs/2311.16502",
+      "resources": {
+        "Project / data": "https://github.com/MMMU-Benchmark/MMMU"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mmmu"
+    },
+    {
+      "name": "MMMU-Pro",
+      "category": "multimodal",
+      "year": "2024",
+      "venue": "ACL 2025",
+      "focus": "More demanding multimodal understanding",
+      "paper": "https://aclanthology.org/2025.acl-long.736/",
+      "resources": {
+        "Project / data": "https://github.com/MMMU-Benchmark/MMMU"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mmmu-pro"
+    },
+    {
+      "name": "DocVQA",
+      "category": "multimodal",
+      "year": "2020",
+      "venue": "WACV 2021",
+      "focus": "Visual document question answering",
+      "paper": "https://arxiv.org/abs/2007.00398",
+      "resources": {
+        "Project / data": "https://www.docvqa.org/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "docvqa"
+    },
+    {
+      "name": "MathVista",
+      "category": "multimodal",
+      "year": "2023",
+      "venue": "ICLR 2024",
+      "focus": "Mathematical reasoning in visual contexts",
+      "paper": "https://arxiv.org/abs/2310.02255",
+      "resources": {
+        "Project / data": "https://mathvista.github.io/"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mathvista"
+    },
+    {
+      "name": "ChartQA",
+      "category": "multimodal",
+      "year": "2022",
+      "venue": "Findings of ACL 2022",
+      "focus": "Chart interpretation and reasoning",
+      "paper": "https://aclanthology.org/2022.findings-acl.177/",
+      "resources": {
+        "Project / data": "https://github.com/vis-nlp/ChartQA"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "chartqa"
+    },
+    {
+      "name": "TruthfulQA",
+      "category": "safety-reliability",
+      "year": "2021",
+      "venue": "ACL 2022",
+      "focus": "Truthfulness under misleading premises",
+      "paper": "https://arxiv.org/abs/2109.07958",
+      "resources": {
+        "Project / data": "https://github.com/sylinrl/TruthfulQA"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "truthfulqa"
+    },
+    {
+      "name": "SimpleQA",
+      "category": "safety-reliability",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Short factual QA and abstention",
+      "paper": "https://arxiv.org/abs/2411.04368",
+      "resources": {
+        "Project / data": "https://github.com/openai/simple-evals"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "simpleqa"
+    },
+    {
+      "name": "HarmBench",
+      "category": "safety-reliability",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Standardized harmful-response and refusal evaluation",
+      "paper": "https://arxiv.org/abs/2402.04249",
+      "resources": {
+        "Project / data": "https://github.com/centerforaisafety/HarmBench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "harmbench"
+    },
+    {
+      "name": "IFEval",
+      "category": "safety-reliability",
+      "year": "2023",
+      "venue": "arXiv",
+      "focus": "Verifiable instruction following",
+      "paper": "https://arxiv.org/abs/2311.07911",
+      "resources": {
+        "Project / data": "https://github.com/google-research/google-research/tree/master/instruction_following_eval"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "ifeval"
+    },
+    {
+      "name": "KMMLU",
+      "category": "multilingual",
+      "year": "2024",
+      "venue": "arXiv",
+      "focus": "Korean multidisciplinary knowledge",
+      "paper": "https://arxiv.org/abs/2402.11548",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/HAERAE-HUB/KMMLU"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "kmmlu"
+    },
+    {
+      "name": "KMMLU-Redux",
+      "category": "multilingual",
+      "year": "2025",
+      "venue": "Findings of EMNLP 2025",
+      "focus": "Audited Korean technical qualification questions",
+      "paper": "https://aclanthology.org/2025.findings-emnlp.1038/",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/LGAI-EXAONE/KMMLU-Redux"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "kmmlu-redux"
+    },
+    {
+      "name": "KMMLU-Pro",
+      "category": "multilingual",
+      "year": "2025",
+      "venue": "Findings of EMNLP 2025",
+      "focus": "Korean professional licensing questions",
+      "paper": "https://aclanthology.org/2025.findings-emnlp.1038/",
+      "resources": {
+        "Project / data": "https://huggingface.co/datasets/LGAI-EXAONE/KMMLU-Pro"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "kmmlu-pro"
+    },
+    {
+      "name": "MGSM",
+      "category": "multilingual",
+      "year": "2022",
+      "venue": "ICLR 2023",
+      "focus": "Multilingual grade-school mathematics",
+      "paper": "https://arxiv.org/abs/2210.03057",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mgsm"
+    },
+    {
+      "name": "XNLI",
+      "category": "multilingual",
+      "year": "2018",
+      "venue": "EMNLP 2018",
+      "focus": "Cross-lingual natural language inference",
+      "paper": "https://aclanthology.org/D18-1269/",
+      "resources": {
+        "Project / data": "https://github.com/facebookresearch/XNLI"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "xnli"
+    },
+    {
+      "name": "MedQA",
+      "category": "specialized",
+      "year": "2020",
+      "venue": "arXiv",
+      "focus": "Medical exam question answering",
+      "paper": "https://arxiv.org/abs/2009.13081",
+      "resources": {
+        "Project / data": "https://github.com/jind11/MedQA"
+      },
+      "kind": "Benchmark",
+      "note": "Not clinical certification.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "medqa"
+    },
+    {
+      "name": "LegalBench",
+      "category": "specialized",
+      "year": "2023",
+      "venue": "NeurIPS 2023",
+      "focus": "Legal reasoning tasks",
+      "paper": "https://arxiv.org/abs/2308.11462",
+      "resources": {
+        "Project / data": "https://github.com/HazyResearch/legalbench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "legalbench"
+    },
+    {
+      "name": "MLE-bench",
+      "category": "specialized",
+      "year": "2024",
+      "venue": "Project / paper",
+      "focus": "Machine learning engineering competitions",
+      "paper": "https://arxiv.org/abs/2410.07095",
+      "resources": {
+        "Project / data": "https://github.com/openai/mle-bench"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mle-bench"
+    },
+    {
+      "name": "PaperBench",
+      "category": "specialized",
+      "year": "2025",
+      "venue": "Project / paper",
+      "focus": "Reproduction of machine learning research",
+      "paper": "https://openai.com/index/paperbench/",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Pin paper subset and resource budget.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "paperbench"
+    },
+    {
+      "name": "HealthBench",
+      "category": "specialized",
+      "year": "2025",
+      "venue": "Project report",
+      "focus": "Health-related conversational responses",
+      "paper": "https://openai.com/index/healthbench/",
+      "resources": {},
+      "kind": "Benchmark",
+      "note": "Not a substitute for clinical evaluation.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "healthbench"
+    },
+    {
+      "name": "MLPerf Inference (Data Center)",
+      "category": "system-performance",
+      "year": "2019",
+      "venue": "Versioned benchmark suite",
+      "focus": "Inference performance under specified accuracy constraints",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://mlcommons.org/benchmarks/inference-datacenter/"
+      },
+      "kind": "Benchmark",
+      "note": "Pin suite version and scenario.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "mlperf-inference-data-center"
+    },
+    {
+      "name": "MLPerf Training",
+      "category": "system-performance",
+      "year": "2018",
+      "venue": "Versioned benchmark suite",
+      "focus": "Time to target quality",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://mlcommons.org/benchmarks/training/"
+      },
+      "kind": "Benchmark",
+      "note": "v6.1 results dated 2026-11-16.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "mlperf-training"
+    },
+    {
+      "name": "MLPerf Endpoints",
+      "category": "system-performance",
+      "year": "2026",
+      "venue": "Versioned benchmark suite",
+      "focus": "Live API throughput, interactivity, concurrency and TTFT",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://mlcommons.org/benchmarks/endpoints/"
+      },
+      "kind": "Benchmark",
+      "note": "v1.0; official results portal lists 2026-12-02; rolling submissions.",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "mlperf-endpoints"
+    },
+    {
+      "name": "BLEU",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "Translation n-gram precision",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://aclanthology.org/P02-1040/"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "bleu"
+    },
+    {
+      "name": "BERTScore",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "Semantic similarity of generated text",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://arxiv.org/abs/1904.09675"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "bertscore"
+    },
+    {
+      "name": "SacreBLEU",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "Reproducible BLEU calculation",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://github.com/mjpost/sacrebleu"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "sacrebleu"
+    },
+    {
+      "name": "Perplexity",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "Exponentiated mean negative log-likelihood",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://huggingface.co/docs/transformers/perplexity"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "perplexity"
+    },
+    {
+      "name": "Exact match / F1",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "Answer and token-overlap scoring",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://rajpurkar.github.io/SQuAD-explorer/"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "exact-match-f1"
+    },
+    {
+      "name": "pass@k",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "At least one correct sample in k generated attempts",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://arxiv.org/abs/2107.03374"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "pass-at-k"
+    },
+    {
+      "name": "pass^k",
+      "category": "metrics-methods",
+      "year": "—",
+      "venue": "Metric / method",
+      "focus": "All k repeated trials succeed",
+      "paper": "",
+      "resources": {
+        "Project / data": "https://arxiv.org/abs/2406.12045"
+      },
+      "kind": "Metric / method",
+      "note": "",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "pass-all-k"
+    }
+  ]
+}
