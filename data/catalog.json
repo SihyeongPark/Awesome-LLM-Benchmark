@@ -2195,6 +2195,24 @@
       "review": "Reference / not fully audited",
       "origin": "Added",
       "id": "pass-all-k"
+    },
+    {
+      "name": "DeFi Bench",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Frontier AI models managing real capital onchain across DeFi portfolios",
+      "paper": "",
+      "resources": {
+        "Project": "https://defi-bench.com",
+        "Methodology": "https://defi-bench.com/methodology"
+      },
+      "kind": "Results / evaluation",
+      "note": "Live onchain benchmark built by Dialectic and powered by Orbit MCP, MakinaX and Venice. Eight frontier AI models each manage $1,000 of real capital across Base, Ethereum and HyperEVM; portfolios are valued hourly from onchain state and ranked in two-week sprints. Public leaderboard and methodology; no public task dataset.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "original_name": "DeFi Bench",
+      "id": "defi-bench"
     }
   ]
 }
