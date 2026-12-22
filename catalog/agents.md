@@ -10,6 +10,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 | --- | --- | --- | --- | --- |
 | APEX-Agents | 2026 | Cross-application professional workflows | Project report | [Paper / report](https://www.mercor.com/blog/introducing-apex-agents/) / [Project / data](https://www.mercor.com/blog/introducing-apex-agents-1-1/) |
 | ClawBench | 2026 | Everyday online tasks executed by agents | arXiv | [Paper / report](https://arxiv.org/abs/2604.08523) / [Code](https://github.com/TIGER-AI-Lab/ClawBench) |
+| DeFi Bench | 2026 | Frontier AI models managing real capital onchain across DeFi portfolios | Project report \* | [Project](https://defi-bench.com) / [Methodology](https://defi-bench.com/methodology) |
 | LifeVal | 2026 | Personalized everyday agent tasks | Project report | [Paper / report](https://openai.com/index/lifeval/) |
 | PerspectiveGap | 2026 | Multi-agent prompt orchestration and role-information assignment | arXiv | [Paper / report](https://arxiv.org/abs/2606.08878) / [Code](https://github.com/WhymustIhaveaname/PerspectiveGap) |
 | SkillsBench | 2026 | Paired agent evaluation with and without skills | Project / paper | [Paper / report](https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/) / [Project / data](https://www.skillsbench.ai/blogs/skillsbench-1-1) |
@@ -30,6 +31,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 - **APEX-Agents:** Version 1.1 updates tasks and grading.
 - **ClawBench:** Paper and repository versions may differ; do not combine task counts.
+- **DeFi Bench:** Live onchain benchmark built by Dialectic and powered by Orbit MCP, MakinaX and Venice. Eight frontier AI models each manage $1,000 of real capital across Base, Ethereum and HyperEVM; portfolios are valued hourly from onchain state and ranked in two-week sprints. Public leaderboard and methodology; no public task dataset.
 - **LifeVal:** Public report does not imply full public task access.
 - **SkillsBench:** v1.1 has 87 tasks; compare matched harnesses.
 - **Word Spies:** Judge-dependent game score; not a general agent capability index.
