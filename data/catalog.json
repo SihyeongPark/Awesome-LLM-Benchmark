@@ -2213,6 +2213,24 @@
       "origin": "Added",
       "original_name": "DeFi Bench",
       "id": "defi-bench"
+    },
+    {
+      "name": "Asha AI Arena",
+      "category": "agents",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Writing game-playing programs and improving them from match results",
+      "paper": "",
+      "resources": {
+        "Project": "https://ashaarena.com/ai-arena/",
+        "Data": "https://ashaarena.com/ai-arena/llms.txt"
+      },
+      "kind": "Results / evaluation",
+      "note": "Models write JavaScript bots for four games (Age of Empires II in a re-creation of its rules, Texas Hold'em, 8-ball, a tank game) and rewrite them after each round. Ratings with 95% ranges; prompts, bots, rated matches and the rating script are public. Built mostly by one of the ranked models.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "original_name": "Asha AI Arena",
+      "id": "asha-ai-arena"
     }
   ]
 }
