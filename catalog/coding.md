@@ -8,6 +8,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 | Resource | Year | Evaluation focus | Source / status | Links |
 | --- | --- | --- | --- | --- |
+| rattle-llm-eval | 2026 | Rattle code generation with a machine-checked proof | Repository \* | [Code](https://github.com/EricFinland/rattle-llm-eval) |
 | SWE Atlas | 2026 | Codebase comprehension, test writing and refactoring | Project / leaderboard | [Project / data](https://labs.scale.com/leaderboard/swe-atlas) |
 | SWE-sweep | 2026 | Autonomous bug discovery and repair | Project / paper | [Paper / report](https://swesweep.com/paper) / [Project / data](https://github.com/facebookresearch/swe-sweep) |
 | WebsiteBench | 2026 | Reconstruction of full-stack websites from browser exploration | Repository \* | [Code](https://github.com/TIGER-AI-Lab/WebsiteBench) / [Harbor Hub](https://hub.harborframework.com/datasets/websitebench/WebsiteBench) |
@@ -22,6 +23,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 ## Interpretation and access notes
 
+- **rattle-llm-eval:** 20 small tasks. Reports answers that pass every test separately from answers that are proved. Tasks, replies and errors are public; the proof track needs Rattle built from source.
 - **SWE Atlas:** Track subtask and harness.
 - **SWE-sweep:** No issue description supplied to the agent.
 - **WebsiteBench:** Pin task release and hidden-test environment.
