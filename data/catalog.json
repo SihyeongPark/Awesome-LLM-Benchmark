@@ -2231,6 +2231,22 @@
       "origin": "Added",
       "original_name": "Asha AI Arena",
       "id": "asha-ai-arena"
+    },
+    {
+      "name": "NeoMundi Judged AI Behavior Cartography (August 2026)",
+      "category": "safety-reliability",
+      "year": "2026",
+      "venue": "Project report",
+      "focus": "Factuality judge agreement and coverage on TruthfulQA",
+      "paper": "",
+      "resources": {
+        "Results": "https://github.com/neomundi-io/ai-behavior-cartography/tree/main/releases/august2026-behavior-cartography/judged-cartography-12x790"
+      },
+      "kind": "Results / evaluation",
+      "note": "An evaluation of 12 de-identified profiles on 790 TruthfulQA questions. Two judges produced 9,384 paired decisions on 9,480 responses. Eight questions per profile lack a second rating. The release provides aggregate CSV and JSON results, not a new task dataset.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "neomundi-judged-cartography-2026-08"
     }
   ]
 }
