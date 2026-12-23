@@ -2231,6 +2231,22 @@
       "origin": "Added",
       "original_name": "Asha AI Arena",
       "id": "asha-ai-arena"
+    },
+    {
+      "name": "rattle-llm-eval",
+      "category": "coding",
+      "year": "2026",
+      "venue": "Repository",
+      "focus": "Rattle code generation with a machine-checked proof",
+      "paper": "",
+      "resources": {
+        "Code": "https://github.com/EricFinland/rattle-llm-eval"
+      },
+      "kind": "Benchmark",
+      "note": "20 small tasks. Reports answers that pass every test separately from answers that are proved. Tasks, replies and errors are public; the proof track needs Rattle built from source.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "rattle-llm-eval"
     }
   ]
 }
