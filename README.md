@@ -12,7 +12,7 @@ A curated collection of datasets, benchmarks, evaluation methods, and tools for 
 | --- | --- | ---: |
 | [Language Understanding & Generation](catalog/language-understanding.md) | GLUE, SQuAD, SNLI, XSum | 33 |
 | [Knowledge, Reasoning & Mathematics](catalog/knowledge-reasoning.md) | MMLU-Pro, GPQA, HLE, ARC-AGI | 21 |
-| [Coding & Software Engineering](catalog/coding.md) | HumanEval, LiveCodeBench, SWE-bench, SWE-sweep | 12 |
+| [Coding & Software Engineering](catalog/coding.md) | HumanEval, LiveCodeBench, SWE-bench, SWE-sweep | 13 |
 | [Agents, Tools & Professional Work](catalog/agents.md) | BFCL, GAIA, Terminal-Bench, SkillsBench | 19 |
 | [Long Context, Retrieval & RAG](catalog/long-context-rag.md) | LongBench, RULER, BEIR, RAGTruth | 10 |
 | [Multimodal & Document Understanding](catalog/multimodal.md) | MMMU, DocVQA, ChartQA | 8 |

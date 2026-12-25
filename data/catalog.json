@@ -2249,6 +2249,23 @@
       "id": "rattle-llm-eval"
     },
     {
+      "name": "gpuemu-corpus",
+      "category": "coding",
+      "year": "2026",
+      "venue": "arXiv",
+      "focus": "Whether the one-shape allclose check in kernel benchmarks catches LLM-style GPU kernel bugs",
+      "paper": "https://arxiv.org/abs/2606.20128",
+      "resources": {
+        "Code": "https://github.com/skelf-labs/gpuemu-corpus",
+        "Checker": "https://github.com/skelf-labs/gpuemu"
+      },
+      "kind": "Evaluation study",
+      "note": "Companion corpus to \"The Correctness Illusion in LLM-Generated GPU Kernels\": 26 ops, 10 seeded LLM-style kernel bugs and 16 correct controls. The one-shape allclose check passes all 10 bugs; a seeded fp64 differential check flags 10/10 bugs and 0/16 controls on 5 GPU classes (paper figures; the raw GPU runs are not public). 4 bugs and 10 controls re-run on CPU in CI. Small; the bugs are LLM-style, not LLM-generated, and it is not a model leaderboard.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "gpuemu-corpus"
+      },
+    {
       "name": "ConfidenceBench",
       "category": "safety-reliability",
       "year": "2026",

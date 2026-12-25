@@ -8,6 +8,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 | Resource | Year | Evaluation focus | Source / status | Links |
 | --- | --- | --- | --- | --- |
+| gpuemu-corpus | 2026 | Whether the one-shape allclose check in kernel benchmarks catches LLM-style GPU kernel bugs | arXiv \* | [Paper / report](https://arxiv.org/abs/2606.20128) / [Code](https://github.com/skelf-labs/gpuemu-corpus) / [Checker](https://github.com/skelf-labs/gpuemu) |
 | rattle-llm-eval | 2026 | Rattle code generation with a machine-checked proof | Repository \* | [Code](https://github.com/EricFinland/rattle-llm-eval) |
 | SWE Atlas | 2026 | Codebase comprehension, test writing and refactoring | Project / leaderboard | [Project / data](https://labs.scale.com/leaderboard/swe-atlas) |
 | SWE-sweep | 2026 | Autonomous bug discovery and repair | Project / paper | [Paper / report](https://swesweep.com/paper) / [Project / data](https://github.com/facebookresearch/swe-sweep) |
@@ -23,6 +24,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 ## Interpretation and access notes
 
+- **gpuemu-corpus:** Companion corpus to "The Correctness Illusion in LLM-Generated GPU Kernels": 26 ops, 10 seeded LLM-style kernel bugs and 16 correct controls. The one-shape allclose check passes all 10 bugs; a seeded fp64 differential check flags 10/10 bugs and 0/16 controls on 5 GPU classes (paper figures; the raw GPU runs are not public). 4 bugs and 10 controls re-run on CPU in CI. Small; the bugs are LLM-style, not LLM-generated, and it is not a model leaderboard.
 - **rattle-llm-eval:** 20 small tasks. Reports answers that pass every test separately from answers that are proved. Tasks, replies and errors are public; the proof track needs Rattle built from source.
 - **SWE Atlas:** Track subtask and harness.
 - **SWE-sweep:** No issue description supplied to the agent.
