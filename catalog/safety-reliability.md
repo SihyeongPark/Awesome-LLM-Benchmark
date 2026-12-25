@@ -8,6 +8,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 | Resource | Year | Evaluation focus | Source / status | Links |
 | --- | --- | --- | --- | --- |
+| ConfidenceBench | 2026 | Verbalized confidence calibration (Brier score) | ICML 2026 Workshop (EIML) \* | [Paper / report](https://arxiv.org/abs/2607.20526) / [Project](https://confidencebench.com) / [Code](https://github.com/mattffc/confidencebench) |
 | SecLens | 2026 | Stakeholder-specific security vulnerability detection | arXiv | [Paper / report](https://arxiv.org/abs/2604.01637) / [Code](https://github.com/mattersec-labs/seclens) |
 | HarmBench | 2024 | Standardized harmful-response and refusal evaluation | arXiv \* | [Paper / report](https://arxiv.org/abs/2402.04249) / [Project / data](https://github.com/centerforaisafety/HarmBench) |
 | SimpleQA | 2024 | Short factual QA and abstention | arXiv \* | [Paper / report](https://arxiv.org/abs/2411.04368) / [Project / data](https://github.com/openai/simple-evals) |
@@ -17,5 +18,6 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 ## Interpretation and access notes
 
+- **ConfidenceBench:** Paper, evaluation code and public leaderboard. Question set is private (200 multiple-choice questions).
 - **SecLens:** arXiv title differs from original README; use the linked paper rather than a reconstructed title.
 - **FEVER:** Fact verification, not generic information extraction.
