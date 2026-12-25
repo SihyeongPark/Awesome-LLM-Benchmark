@@ -16,7 +16,7 @@ A curated collection of datasets, benchmarks, evaluation methods, and tools for 
 | [Agents, Tools & Professional Work](catalog/agents.md) | BFCL, GAIA, Terminal-Bench, SkillsBench | 19 |
 | [Long Context, Retrieval & RAG](catalog/long-context-rag.md) | LongBench, RULER, BEIR, RAGTruth | 10 |
 | [Multimodal & Document Understanding](catalog/multimodal.md) | MMMU, DocVQA, ChartQA | 8 |
-| [Safety, Factuality & Reliability](catalog/safety-reliability.md) | TruthfulQA, SimpleQA, IFEval, SecLens | 6 |
+| [Safety, Factuality & Reliability](catalog/safety-reliability.md) | TruthfulQA, SimpleQA, IFEval, SecLens | 7 |
 | [Multilingual & Language-Specific Evaluation](catalog/multilingual.md) | KMMLU, MGSM, XNLI | 7 |
 | [Domain-Specific & Research Evaluation](catalog/specialized.md) | ESGenius, HealthBench, SciΠvot, Procurement Bench | 9 |
 | [System Performance](catalog/system-performance.md) | MLPerf Inference, Training, Endpoints | 3 |

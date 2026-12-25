@@ -2264,6 +2264,23 @@
       "review": "Reference / not fully audited",
       "origin": "Added",
       "id": "gpuemu-corpus"
+      },
+    {
+      "name": "ConfidenceBench",
+      "category": "safety-reliability",
+      "year": "2026",
+      "venue": "ICML 2026 Workshop (EIML)",
+      "focus": "Verbalized confidence calibration (Brier score)",
+      "paper": "https://arxiv.org/abs/2607.20526",
+      "resources": {
+        "Project": "https://confidencebench.com",
+        "Code": "https://github.com/mattffc/confidencebench"
+      },
+      "kind": "Benchmark",
+      "note": "Paper, evaluation code and public leaderboard. Question set is private (200 multiple-choice questions).",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "confidencebench"
     }
   ]
 }
