@@ -2298,6 +2298,24 @@
       "review": "Reference / not fully audited",
       "origin": "Added",
       "id": "staylocal"
+    },
+    {
+      "name": "SafeSight Fresh Bug-Fix",
+      "category": "coding",
+      "year": "2026",
+      "venue": "Repository",
+      "focus": "Whether coding agents resolve recently merged bug fixes in Go, Python, JavaScript and TypeScript repositories, graded by held-out tests",
+      "paper": "",
+      "resources": {
+        "Leaderboard": "https://huggingface.co/spaces/safesightanalytics/safesight-fresh-bugfix-leaderboard",
+        "Code": "https://github.com/safesightanalytics/safesight-agent",
+        "Tasks": "https://huggingface.co/datasets/safesightanalytics/safesight-fresh-bugfix-leaderboard"
+      },
+      "kind": "Benchmark",
+      "note": "",
+      "review": "Source checked",
+      "origin": "Added",
+      "id": "safesight-fresh-bugfix"
     }
   ]
 }
