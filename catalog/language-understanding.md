@@ -8,6 +8,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 | Resource | Year | Evaluation focus | Source / status | Links |
 | --- | --- | --- | --- | --- |
+| StayLocal | 2026 | Open-book field extraction with evidence spans and abstention | GitHub repository (no paper) \* | [Project](https://github.com/Mine-FNL/staylocal) / [Data](https://github.com/Mine-FNL/staylocal/blob/main/data/test.jsonl) / [Scorer](https://github.com/Mine-FNL/staylocal/blob/main/evaluate.py) |
 | ANLI | 2020 | Adversarial natural language inference | ACL 2020 \* | [Paper / report](https://aclanthology.org/2020.acl-main.441.pdf) / [Code](https://github.com/facebookresearch/anli) |
 | CoQA | 2019 | Conversational reading comprehension | TACL 2019 \* | [Paper / report](https://aclanthology.org/Q19-1016.pdf) / [Project](https://stanfordnlp.github.io/coqa/) |
 | Natural Questions (NQ) | 2019 | Open-domain QA from real queries | TACL 2019 \* | [Paper / report](https://aclanthology.org/Q19-1026.pdf) / [Project](https://ai.google.com/research/NaturalQuestions/dataset) |
@@ -44,6 +45,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 ## Interpretation and access notes
 
+- **StayLocal:** Repository-hosted benchmark, submitted by its author. 140-row test split across seven subsets and four difficulty levels; an instance counts as correct only when every gold field matches, every evidence span occurs in the document and every abstain field stays empty. MIT licence, dependency-free scorer, eval.yaml for Hugging Face Hub registration. No paper and no published model results.
 - **AX (GLUE):** Suite reference year, not the original task release year.
 - **BoolQ:** Suite reference year, not the original task release year.
 - **CB:** Suite reference year, not the original task release year.
