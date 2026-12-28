@@ -2281,6 +2281,23 @@
       "review": "Reference / not fully audited",
       "origin": "Added",
       "id": "confidencebench"
+    },
+    {
+      "name": "StayLocal",
+      "category": "language-understanding",
+      "year": "2026",
+      "venue": "GitHub repository (no paper)",
+      "focus": "Open-book field extraction with evidence spans and abstention",
+      "resources": {
+        "Project": "https://github.com/Mine-FNL/staylocal",
+        "Data": "https://github.com/Mine-FNL/staylocal/blob/main/data/test.jsonl",
+        "Scorer": "https://github.com/Mine-FNL/staylocal/blob/main/evaluate.py"
+      },
+      "kind": "Benchmark / dataset",
+      "note": "Repository-hosted benchmark, submitted by its author. 140-row test split across seven subsets and four difficulty levels; an instance counts as correct only when every gold field matches, every evidence span occurs in the document and every abstain field stays empty. MIT licence, dependency-free scorer, eval.yaml for Hugging Face Hub registration. No paper and no published model results.",
+      "review": "Reference / not fully audited",
+      "origin": "Added",
+      "id": "staylocal"
     }
   ]
 }
