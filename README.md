@@ -10,19 +10,19 @@ A curated collection of datasets, benchmarks, evaluation methods, and tools for 
 
 | Evaluation area | Examples | Entries |
 | --- | --- | ---: |
-| [Language Understanding & Generation](catalog/language-understanding.md) | GLUE, SQuAD, SNLI, XSum | 33 |
+| [Language Understanding & Generation](catalog/language-understanding.md) | GLUE, SQuAD, SNLI, XSum | 34 |
 | [Knowledge, Reasoning & Mathematics](catalog/knowledge-reasoning.md) | MMLU-Pro, GPQA, HLE, ARC-AGI | 21 |
-| [Coding & Software Engineering](catalog/coding.md) | HumanEval, LiveCodeBench, SWE-bench, SWE-sweep | 11 |
+| [Coding & Software Engineering](catalog/coding.md) | HumanEval, LiveCodeBench, SWE-bench, SWE-sweep | 14 |
 | [Agents, Tools & Professional Work](catalog/agents.md) | BFCL, GAIA, Terminal-Bench, SkillsBench | 19 |
 | [Long Context, Retrieval & RAG](catalog/long-context-rag.md) | LongBench, RULER, BEIR, RAGTruth | 10 |
 | [Multimodal & Document Understanding](catalog/multimodal.md) | MMMU, DocVQA, ChartQA | 8 |
-| [Safety, Factuality & Reliability](catalog/safety-reliability.md) | TruthfulQA, SimpleQA, IFEval, SecLens | 7 |
+| [Safety, Factuality & Reliability](catalog/safety-reliability.md) | TruthfulQA, SimpleQA, IFEval, SecLens | 8 |
 | [Multilingual & Language-Specific Evaluation](catalog/multilingual.md) | KMMLU, MGSM, XNLI | 7 |
 | [Domain-Specific & Research Evaluation](catalog/specialized.md) | ESGenius, HealthBench, SciΠvot, Procurement Bench | 9 |
 | [System Performance](catalog/system-performance.md) | MLPerf Inference, Training, Endpoints | 3 |
 | [Metrics & Evaluation Methods](catalog/metrics-methods.md) | ROUGE, BLEU, pass@k, pass^k | 9 |
 
-The catalog currently contains **137 entries** across 11 areas, including benchmarks, task references, metrics and evaluation studies. Counts do not represent distinct runnable datasets. See [editorial policy](docs/editorial-policy.md) for evidence and inclusion criteria.
+The catalog currently contains **142 entries** across 11 areas, including benchmarks, task references, metrics and evaluation studies. Counts do not represent distinct runnable datasets. See [editorial policy](docs/editorial-policy.md) for evidence and inclusion criteria.
 
 ## Recent highlights
 
