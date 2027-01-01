@@ -8,6 +8,7 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 | Resource | Year | Evaluation focus | Source / status | Links |
 | --- | --- | --- | --- | --- |
+| QuestionnaireBench | 2027 | Grounded vendor security questionnaire answering, policy-section citation F1, and unanswerable hallucination refusal (360 questions, 4 synthetic policy packs) | Open Release \* | [GitHub](https://github.com/KUSHALPURIRI7/questionnairebench) / [Dataset](https://huggingface.co/datasets/4567kp/questionnairebench) / [Leaderboard](https://kushalpuriri7.github.io/questionnairebench/) |
 | NoLiMa | 2025 | Long-context retrieval beyond literal matching | arXiv \* | [Paper / report](https://arxiv.org/abs/2502.05167) |
 | T2-RAGBench | 2025 | Text-and-table QA over financial reports | EACL 2026 | [Paper / report](https://aclanthology.org/2026.eacl-long.8/) / [Project / data](https://t2ragbench.demo.hcds.uni-hamburg.de/) |
 | LongBench v2 | 2024 | Long-context reasoning | ACL 2025 \* | [Paper / report](https://aclanthology.org/2025.acl-long.183/) / [Project / data](https://github.com/THUDM/LongBench) |
@@ -21,4 +22,5 @@ Year = reference year; publication may be later. An asterisk marks a reference n
 
 ## Interpretation and access notes
 
+- **QuestionnaireBench:** 360 original security questionnaire items mapped to SOC 2, ISO 27001, GDPR, and DPDP; includes 72 unanswerable abstention tests and a zero-dependency scorer.
 - **RAGTruth:** Preprint timestamp may fall on 2023-12-31; reference year 2024.

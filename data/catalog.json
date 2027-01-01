@@ -2264,7 +2264,7 @@
       "review": "Reference / not fully audited",
       "origin": "Added",
       "id": "gpuemu-corpus"
-      },
+    },
     {
       "name": "ConfidenceBench",
       "category": "safety-reliability",
@@ -2316,6 +2316,25 @@
       "review": "Source checked",
       "origin": "Added",
       "id": "safesight-fresh-bugfix"
+    },
+    {
+      "id": "questionnairebench",
+      "name": "QuestionnaireBench",
+      "category": "long-context-rag",
+      "year": "2027",
+      "venue": "Open Release",
+      "focus": "Grounded vendor security questionnaire answering, policy-section citation F1, and unanswerable hallucination refusal (360 questions, 4 synthetic policy packs)",
+      "paper": "",
+      "resources": {
+        "GitHub": "https://github.com/KUSHALPURIRI7/questionnairebench",
+        "Dataset": "https://huggingface.co/datasets/4567kp/questionnairebench",
+        "Leaderboard": "https://kushalpuriri7.github.io/questionnairebench/"
+      },
+      "kind": "Benchmark",
+      "note": "360 original security questionnaire items mapped to SOC 2, ISO 27001, GDPR, and DPDP; includes 72 unanswerable abstention tests and a zero-dependency scorer.",
+      "review": "Community submission",
+      "origin": "Community submission",
+      "original_name": "QuestionnaireBench"
     }
   ]
 }
